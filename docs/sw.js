@@ -1,4 +1,4 @@
-const CACHE_NAME = 'hsa-master-v13_20261127';
+const CACHE_NAME = 'hsa-master-v14_20261128';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
